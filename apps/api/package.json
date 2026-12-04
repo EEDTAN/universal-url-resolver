@@ -4,11 +4,11 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@fastify/rate-limit": "11.2.1",
-    "@fastify/static": "10.1.5",
+    "@fastify/rate-limit": "11.3.0",
+    "@fastify/static": "11.0.0",
     "@urlresolve/browser-resolver": "workspace:*",
     "@urlresolve/core": "workspace:*",
     "@urlresolve/url-parser": "workspace:*",
-    "fastify": "5.12.5"
+    "fastify": "5.12.8"
   }
 }
